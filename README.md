@@ -1,5 +1,10 @@
 # Neon Games
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="neon-games — Two free open-world browser games on the Neon Engine — Dead Zone (zombie survival) and Neon Police." width="100%">
+</p>
+<!-- visual:end -->
 
 ![Screenshot](docs/shot.png)
 **Two free, open-world browser games that run straight from your browser — no install, no account, no backend.**
